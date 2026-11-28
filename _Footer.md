@@ -1,0 +1,1 @@
+Data sourced from the CDLI Non-Standard Speech Dataset, Centre for Digital Language Inclusion, UCL, 2025. This project was funded by UK International Development through the AT2030 Programme with support from Google.org. Not a diagnostic tool.
